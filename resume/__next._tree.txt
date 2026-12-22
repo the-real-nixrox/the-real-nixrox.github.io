@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3baf9vxca75i1.css","style"]
+:HL["/_next/static/chunks/32gah30_i4c4i.css","style"]
+:HL["/fonts/dm-sans.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/space-grotesk.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"resume","h":96,"c":"$Q2"}]]
+0:{"b":"1QPJWU_FhkeAv9LK7j262","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

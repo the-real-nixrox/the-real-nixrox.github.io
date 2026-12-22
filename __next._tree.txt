@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3baf9vxca75i1.css","style"]
+:HL["/_next/static/chunks/2v6rmhpphwfc-.css","style"]
 :HL["/_next/static/chunks/3rvp2-8a4r67u.css","style"]
 :HL["/fonts/dm-sans.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/space-grotesk.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"rXlCHQjgVwMex11l7kgrv","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"X3-x0m1AyB0HVCUEgqW51","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
